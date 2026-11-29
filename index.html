@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aurelia — a luxury hair and beauty atelier. Expert colour, precision cuts, skincare and bridal styling in an intimate, elegant setting." />
+  <title>Aurelia | Hair & Beauty Atelier</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230b0a09'/%3E%3Ctext x='50' y='73' font-size='70' font-family='Georgia' font-style='italic' text-anchor='middle' fill='%23c9a24a'%3EA%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Aurelia home">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">AURELIA<span class="logo-sub">HAIR &amp; BEAUTY ATELIER</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#booking" class="btn btn-gold btn-sm nav-book">Book Now</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-bg" role="img" aria-label="Elegant salon interior with warm lighting"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <p class="eyebrow reveal">Hair &nbsp;•&nbsp; Skin &nbsp;•&nbsp; Beauty</p>
+        <h1 class="hero-title reveal">
+          Where beauty<br />
+          becomes <em>art.</em>
+        </h1>
+        <p class="hero-text reveal">
+          A private atelier for the art of looking and feeling extraordinary.
+          Bespoke colour, precision cuts and ritual skincare — crafted just for you.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#booking" class="btn btn-gold">Book an Appointment <span aria-hidden="true">→</span></a>
+          <a href="#services" class="btn btn-outline">Explore Services</a>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div class="stat"><strong data-count="15">0</strong><span>+ Years of Craft</span></div>
+          <div class="stat"><strong data-count="20">0</strong><span>K+ Happy Clients</span></div>
+          <div class="stat"><strong data-count="49" data-suffix="%">0</strong><span>% Five-Star Reviews</span></div>
+        </div>
+      </div>
+
+      <a href="#services" class="scroll-cue" aria-label="Scroll to services">
+        <span class="scroll-line"></span>
+        <span>SCROLL TO DISCOVER</span>
+      </a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Colour &amp; Balayage ✦ Precision Cuts ✦ Bridal Styling ✦ Skin Rituals ✦ Nail Artistry ✦&nbsp;</span>
+        <span>Colour &amp; Balayage ✦ Precision Cuts ✦ Bridal Styling ✦ Skin Rituals ✦ Nail Artistry ✦&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">What We Do</p>
+          <h2 class="section-title">The Art of <em>Transformation</em></h2>
+          <p class="section-subtitle">
+            Every service is a collaboration — your vision, our expertise, and a little bit of magic.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=700&q=80" alt="A precise, contemporary haircut" loading="lazy" />
+              <span class="service-num">01</span>
+              <span class="service-tag">Hair</span>
+            </div>
+            <div class="service-body">
+              <h3>Precision Cutting</h3>
+              <p>Bespoke cuts shaped to your features, lifestyle and personality — down to the last detail.</p>
+              <div class="service-foot"><span>From $65</span><a href="#booking" data-service="Precision Cutting">Book <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80" alt="Rich, dimensional hair colour" loading="lazy" />
+              <span class="service-num">02</span>
+              <span class="service-tag">Colour</span>
+            </div>
+            <div class="service-body">
+              <h3>Colour &amp; Balayage</h3>
+              <p>Hand-painted dimension and rich, luminous tones using only premium, kind-to-hair formulas.</p>
+              <div class="service-foot"><span>From $140</span><a href="#booking" data-service="Colour &amp; Balayage">Book <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=80" alt="Soft bridal makeup and styling" loading="lazy" />
+              <span class="service-num">03</span>
+              <span class="service-tag">Bridal</span>
+            </div>
+            <div class="service-body">
+              <h3>Bridal &amp; Event Styling</h3>
+              <p>Editorial updos and soft, romantic styling for the moments you'll remember forever.</p>
+              <div class="service-foot"><span>From $120</span><a href="#booking" data-service="Bridal &amp; Event Styling">Book <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=80" alt="A relaxing facial treatment" loading="lazy" />
+              <span class="service-num">04</span>
+              <span class="service-tag">Skin</span>
+            </div>
+            <div class="service-body">
+              <h3>Skin Rituals</h3>
+              <p>Results-driven facials and nourishing treatments that restore your natural, healthy glow.</p>
+              <div class="service-foot"><span>From $95</span><a href="#booking" data-service="Skin Rituals">Book <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=700&q=80" alt="Beautifully finished nail art" loading="lazy" />
+              <span class="service-num">05</span>
+              <span class="service-tag">Nails</span>
+            </div>
+            <div class="service-body">
+              <h3>Nail Artistry</h3>
+              <p>Manicures, pedicures and intricate nail art — the perfect finishing touch, done to perfection.</p>
+              <div class="service-foot"><span>From $55</span><a href="#booking" data-service="Nail Artistry">Book <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=80" alt="Stylist finishing a polished blowout" loading="lazy" />
+              <span class="service-num">06</span>
+              <span class="service-tag">Styling</span>
+            </div>
+            <div class="service-body">
+              <h3>Blowouts &amp; Styling</h3>
+              <p>Salon-perfect smoothness and movement that lasts — for everyday or a night to remember.</p>
+              <div class="service-foot"><span>From $45</span><a href="#booking" data-service="Blowouts &amp; Styling">Book <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=700&q=80" alt="Hair extensions being applied in the salon" loading="lazy" />
+              <span class="service-num">07</span>
+              <span class="service-tag">Hair</span>
+            </div>
+            <div class="service-body">
+              <h3>Hair Extensions</h3>
+              <p>Seamless, natural-looking length and volume, colour-matched and fitted with expert care.</p>
+              <div class="service-foot"><span>From $180</span><a href="#booking" data-service="Hair Extensions">Book <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=80" alt="Sleek, glossy smoothed hair" loading="lazy" />
+              <span class="service-num">08</span>
+              <span class="service-tag">Hair</span>
+            </div>
+            <div class="service-body">
+              <h3>Keratin &amp; Smoothing</h3>
+              <p>Frizz-free, mirror-shine results that keep your hair soft, manageable and beautifully healthy.</p>
+              <div class="service-foot"><span>From $160</span><a href="#booking" data-service="Keratin &amp; Smoothing">Book <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=80" alt="Classic barber grooming ritual" loading="lazy" />
+              <span class="service-num">09</span>
+              <span class="service-tag">Grooming</span>
+            </div>
+            <div class="service-body">
+              <h3>Men's Grooming</h3>
+              <p>Sharp cuts, classic shaves and considered grooming — timeless craft with a modern edge.</p>
+              <div class="service-foot"><span>From $45</span><a href="#booking" data-service="Men's Grooming">Book <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=80" alt="Makeup artist applying a polished look" loading="lazy" />
+              <span class="service-num">10</span>
+              <span class="service-tag">Beauty</span>
+            </div>
+            <div class="service-body">
+              <h3>Makeup Artistry</h3>
+              <p>Flawless, photographed-ready makeup tailored to your features, occasion and personal style.</p>
+              <div class="service-foot"><span>From $85</span><a href="#booking" data-service="Makeup Artistry">Book <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=700&q=80" alt="A soothing salon hair and scalp treatment" loading="lazy" />
+              <span class="service-num">11</span>
+              <span class="service-tag">Wellness</span>
+            </div>
+            <div class="service-body">
+              <h3>Scalp Therapy</h3>
+              <p>Revitalising treatments that calm, cleanse and restore balance from root to tip.</p>
+              <div class="service-foot"><span>From $75</span><a href="#booking" data-service="Scalp Therapy">Book <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-image">
+              <img src="https://images.unsplash.com/photo-1515688594390-b649af70d282?auto=format&fit=crop&w=700&q=80" alt="Lash and brow beauty tools" loading="lazy" />
+              <span class="service-num">12</span>
+              <span class="service-tag">Beauty</span>
+            </div>
+            <div class="service-body">
+              <h3>Lash &amp; Brow Design</h3>
+              <p>Thoughtfully shaped brows and lifted lashes that frame your face to perfection.</p>
+              <div class="service-foot"><span>From $40</span><a href="#booking" data-service="Lash &amp; Brow Design">Book <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-images reveal">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80" alt="Stylist working in a warm, elegant salon" loading="lazy" />
+          </div>
+          <div class="about-img-small">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="Close-up of a finished hairstyle" loading="lazy" />
+          </div>
+          <div class="about-badge"><span>15</span><small>YEARS OF<br />EXCELLENCE</small></div>
+        </div>
+
+        <div class="about-content reveal">
+          <p class="eyebrow">Our Story</p>
+          <h2 class="section-title">A sanctuary for your <em>beauty ritual.</em></h2>
+          <p class="section-subtitle">
+            Aurelia was born from a simple belief: beauty should feel as good as it looks. What began as
+            one stylist with a dream has become a haven for those who appreciate the finer details.
+          </p>
+          <p class="about-body">
+            Our team of internationally trained artists takes the time to truly listen. We combine
+            technical mastery with an intuitive eye for what makes you feel most like yourself — using
+            only premium products and a whole lot of heart.
+          </p>
+
+          <ul class="about-list">
+            <li><span aria-hidden="true">✦</span> Consultation before every service</li>
+            <li><span aria-hidden="true">✦</span> Premium, cruelty-free product lines</li>
+            <li><span aria-hidden="true">✦</span> A private, unhurried atmosphere</li>
+          </ul>
+
+          <div class="signature">
+            <span class="signature-name">Isabella Moreau</span>
+            <span class="signature-role">Founder &amp; Creative Director</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">The Gallery</p>
+          <h2 class="section-title">Work That <em>Speaks for Itself</em></h2>
+          <p class="section-subtitle">A glimpse into the transformations, textures and moments we create.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <button class="gallery-item gallery-tall" data-full="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1400&q=85" data-caption="Soft dimensional colour" aria-label="View image: Soft dimensional colour">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80" alt="Woman with softly styled dimensional hair colour" loading="lazy" />
+            <span class="gallery-overlay"><small>Colour</small><strong>Soft Dimension</strong></span>
+          </button>
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1400&q=85" data-caption="Modern precision cut" aria-label="View image: Modern precision cut">
+            <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=80" alt="Modern precision haircut" loading="lazy" />
+            <span class="gallery-overlay"><small>Cutting</small><strong>The Modern Bob</strong></span>
+          </button>
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1400&q=85" data-caption="Nail artistry" aria-label="View image: Nail artistry">
+            <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=800&q=80" alt="Elegant painted nails" loading="lazy" />
+            <span class="gallery-overlay"><small>Nails</small><strong>Delicate Detail</strong></span>
+          </button>
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1400&q=85" data-caption="Bridal beauty" aria-label="View image: Bridal beauty">
+            <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80" alt="Bridal makeup and styling" loading="lazy" />
+            <span class="gallery-overlay"><small>Bridal</small><strong>Soft Glamour</strong></span>
+          </button>
+          <button class="gallery-item gallery-wide" data-full="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=85" data-caption="The Aurelia experience" aria-label="View image: The Aurelia experience">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80" alt="Serene spa treatment room" loading="lazy" />
+            <span class="gallery-overlay"><small>Spa</small><strong>The Aurelia Experience</strong></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="section reviews" id="reviews">
+      <div class="container reviews-inner">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Client Love</p>
+          <h2 class="section-title">Kind Words, <em>Beautiful Souls</em></h2>
+        </div>
+
+        <div class="slider reveal" id="slider">
+          <div class="slider-track">
+            <div class="slide is-active">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                "I've never left a salon feeling so utterly myself — only more radiant. The colour is
+                everything I hoped for and the experience was pure indulgence."
+              </blockquote>
+              <div class="slide-author"><strong>Sophie Laurent</strong><span>Colour &amp; Cut · March 2026</span></div>
+            </div>
+            <div class="slide">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                "Aurelia is in a league of its own. From the warm welcome to the final touch, every
+                moment felt considered and luxurious. My bridal styling was flawless."
+              </blockquote>
+              <div class="slide-author"><strong>Amara Chen</strong><span>Bridal Styling · January 2026</span></div>
+            </div>
+            <div class="slide">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                "The team truly listens. They transformed my hair while keeping it healthy and strong.
+                I've finally found my forever salon."
+              </blockquote>
+              <div class="slide-author"><strong>Olivia Bennett</strong><span>Balayage · February 2026</span></div>
+            </div>
+          </div>
+
+          <div class="slider-controls">
+            <button class="slider-arrow" id="prevSlide" aria-label="Previous review">←</button>
+            <div class="slider-dots" id="sliderDots" aria-label="Choose review"></div>
+            <button class="slider-arrow" id="nextSlide" aria-label="Next review">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING ============ -->
+    <section class="section booking" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-intro reveal">
+          <p class="eyebrow">Reserve Your Moment</p>
+          <h2 class="section-title">Your chair <em>awaits.</em></h2>
+          <p class="section-subtitle">
+            Tell us a little about your visit and we'll be in touch to confirm your appointment.
+            Same-week bookings are often available.
+          </p>
+
+          <div class="booking-details">
+            <div class="booking-detail">
+              <span class="detail-icon" aria-hidden="true">◷</span>
+              <div><strong>Opening Hours</strong><span>Tue–Sat: 9:00 AM – 7:00 PM<br />Sun: 10:00 AM – 4:00 PM · Mon: Closed</span></div>
+            </div>
+            <div class="booking-detail">
+              <span class="detail-icon" aria-hidden="true">✆</span>
+              <div><strong>Call Us</strong><span><a href="tel:+12125550148">+1 (212) 555-0148</a></span></div>
+            </div>
+            <div class="booking-detail">
+              <span class="detail-icon" aria-hidden="true">✉</span>
+              <div><strong>Email</strong><span><a href="mailto:hello@aurelia.salon">hello@aurelia.salon</a></span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-form-wrap reveal">
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+                <small class="error" id="nameError"></small>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" required />
+                <small class="error" id="phoneError"></small>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <small class="error" id="emailError"></small>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="service">Service</label>
+                <select id="service" name="service" required>
+                  <option value="">Choose a service</option>
+                  <option>Precision Cutting</option>
+                  <option>Colour &amp; Balayage</option>
+                  <option>Bridal &amp; Event Styling</option>
+                  <option>Skin Rituals</option>
+                  <option>Nail Artistry</option>
+                  <option>Blowouts &amp; Styling</option>
+                  <option>Hair Extensions</option>
+                  <option>Keratin &amp; Smoothing</option>
+                  <option>Men's Grooming</option>
+                  <option>Makeup Artistry</option>
+                  <option>Scalp Therapy</option>
+                  <option>Lash &amp; Brow Design</option>
+                </select>
+                <small class="error" id="serviceError"></small>
+              </div>
+              <div class="form-group">
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" name="date" required />
+                <small class="error" id="dateError"></small>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="time">Preferred Time</label>
+              <select id="time" name="time" required>
+                <option value="">Choose a time</option>
+                <option>09:00 AM</option><option>10:00 AM</option><option>11:00 AM</option>
+                <option>12:00 PM</option><option>01:00 PM</option><option>02:00 PM</option>
+                <option>03:00 PM</option><option>04:00 PM</option><option>05:00 PM</option><option>06:00 PM</option>
+              </select>
+              <small class="error" id="timeError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="notes">Anything we should know? <span class="optional">(optional)</span></label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Hair goals, inspiration, special requests..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-block">Request Appointment <span aria-hidden="true">→</span></button>
+            <p class="form-note">We'll confirm your booking by phone or email within 24 hours.</p>
+          </form>
+
+          <div class="booking-success" id="bookingSuccess" hidden>
+            <div class="success-icon" aria-hidden="true">✓</div>
+            <h3>Request Received</h3>
+            <p>Thank you, <strong id="successName">friend</strong>. We've received your booking request and will be in touch shortly to confirm.</p>
+            <div class="success-summary" id="successSummary"></div>
+            <button type="button" class="btn btn-outline" id="anotherBooking">Make Another Request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT / FOOTER ============ -->
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="logo">
+              <span class="logo-mark">A</span>
+              <span class="logo-text">AURELIA<span class="logo-sub">HAIR &amp; BEAUTY ATELIER</span></span>
+            </a>
+            <p>Beauty, thoughtfully crafted. A little sanctuary in the heart of the city.</p>
+            <div class="socials">
+              <a href="#" aria-label="Instagram">ig</a>
+              <a href="#" aria-label="Facebook">fb</a>
+              <a href="#" aria-label="Pinterest">pin</a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <a href="#services">Services</a>
+            <a href="#about">Our Story</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#booking">Book Now</a>
+          </div>
+
+          <div class="footer-col">
+            <h4>Find Us</h4>
+            <p>128 Madison Avenue<br />New York, NY 10016</p>
+            <a href="tel:+12125550148">+1 (212) 555-0148</a>
+            <a href="mailto:hello@aurelia.salon">hello@aurelia.salon</a>
+          </div>
+
+          <div class="footer-col">
+            <h4>Newsletter</h4>
+            <p>Beauty tips, offers and first access to new appointments.</p>
+            <form class="newsletter" id="newsletterForm" novalidate>
+              <input type="email" id="newsletterEmail" placeholder="Your email address" aria-label="Email address for newsletter" required />
+              <button type="submit" aria-label="Subscribe">→</button>
+            </form>
+            <small id="newsletterMessage" class="newsletter-message"></small>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© <span id="year">2026</span> Aurelia Hair &amp; Beauty Atelier. All rights reserved.</p>
+          <p>Crafted with <span class="gold-text">♥</span> and a little gold dust.</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">×</button>
+    <figure>
+      <img id="lightboxImg" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
